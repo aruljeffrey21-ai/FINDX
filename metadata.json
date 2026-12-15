@@ -1,0 +1,6 @@
+{
+  "name": "FINDX – AI Smart Lost and Found",
+  "description": "An intelligent Lost and Found platform that connects lost belongings with their rightful owners through AI-powered matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
